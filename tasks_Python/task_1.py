@@ -1,0 +1,10 @@
+a = 'Abrakadabra'
+print(a[2])
+print(a [-2])
+print(a[:5:1])
+print(a[:-2:1])
+print(a[::2])
+print(a[1::2])
+print(a[::-1])
+print(a[::-2])
+print(len(a))

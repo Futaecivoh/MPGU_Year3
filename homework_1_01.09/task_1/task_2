@@ -1,0 +1,27 @@
+class Book:
+    # Члены класса
+    # 1. Поля
+    def __init__(self, name, author, pages, readPages):
+        self.name: str = name
+        self.author: str = author
+        self.pages: float = pages
+        self.readPages: float = readPages
+    
+    # 2. Методы    
+    def read(self, pages):
+        if  self.readPages + pages > self.pages:
+            self.readPages = self.pages
+        else:
+            self.readPages += pages
+    def __str__(self) -> str:
+          return f'"{self.name}" — {self.author}, {self.readPages}/{self.pages} стр.'
+
+
+def main():
+    b1 = Book("Война и мир", "Лев Толстой", 1200, 100)
+    print(b1)     
+    b1.read(200)    
+    print(b1)   
+    
+if __name__ == '__main__':
+    main()

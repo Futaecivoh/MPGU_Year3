@@ -1,0 +1,28 @@
+class Bank_Account:
+    def __init__(self, name, number, balance):
+        self.name: str = name
+        self.number: int = number
+        self.balance: float = balance
+    
+    def top_up(self, balance) -> float:
+        self.balance += balance
+        
+    def withdraw(self, money_withdraw) -> float:
+        if money_withdraw > self.balance:
+              return "Недостаточно средств"
+        else: self.balance -= money_withdraw
+        
+    def get_balance(self) -> float:
+        return self.balance
+    
+    def __str__(self) -> str:
+        return f'Количество денег {self.balance} руб.'
+    
+def main():
+    b1 = Bank_Account("Петя", 25554123, 100)
+    result = b1.withdraw(200)
+    print(result)
+    print(b1)
+    
+if __name__ == "__main__":
+    main()

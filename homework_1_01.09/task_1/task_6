@@ -1,0 +1,21 @@
+class Human:
+    def __init__(self, name, age, height):
+        self.name: str = name
+        self.age: int = age
+        self.height: int = height
+
+    def Birthday(self):
+        self.age += 1
+    
+    def __str__(self):
+        return f"Имя = {self.name} Возраст = {self.age}"
+    
+def main():
+    a1 = Human("Аркадий", 500, 200)
+    print(a1)
+    a1.Birthday()
+    print(a1)
+    
+    
+if __name__ == "__main__":
+    main()

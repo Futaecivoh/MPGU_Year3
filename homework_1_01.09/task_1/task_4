@@ -1,0 +1,22 @@
+import math
+
+class Circle:
+    def __init__(self, radius: int):
+        self.radius: int = radius
+        
+    def Square(self) -> float:
+        return math.pi * (self.radius ** 2)
+    def Length(self) -> float:
+        return 2 * math.pi * self.radius
+    
+    def __str__(self):
+        return (f"Площадь круга - {self.Square():.2f} \n"
+                f"Длина окружности - {self.Length():.2f} \n"
+                f"Радиус - {self.radius}")
+    
+def main():
+    b1 = Circle(10)
+    print(b1)
+    
+if __name__ == "__main__":
+    main()

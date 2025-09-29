@@ -1,0 +1,23 @@
+class Product:
+    def __init__(self, name: str, price: float, stock: bool):
+        self.name: str = name
+        self.price: float = price
+        self.stock: bool = stock
+        
+    def buy(self, quantity: int) -> bool:
+       if quantity > 0:
+           return True
+       else: return False
+    
+    def get_stock_status(self) -> str:
+        return "Продукт в наличии" if self.stock else "Продукта нет в наличии"
+    
+    def __str__(self):
+        return f' Название товара = {self.name} \n Цена товара = {self.price} \n Наличие в магазине = {self.get_stock_status()}'
+    
+def main():
+    Chocolate = Product("Шоколадка", 200, True)
+    print(Chocolate)
+    
+if __name__ == "__main__":
+    main()

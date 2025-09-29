@@ -1,0 +1,92 @@
+class Work:
+    def __init__(self, name: str, page: int):
+        self.name = name
+        self.page = page
+
+class Author:
+    def __init__(self, full_name: str, biography: str):
+        self.full_name = full_name
+        self.biography = biography
+        self.work: list[Work] = []
+        
+    def add_work(self, work: Work) -> None:
+        if work not in self.work:
+            self.work.append(work)
+    
+    def remove_work(self, work: Work) -> None:
+        if work in self.work:
+            self.work.remove(work)
+
+class Publication:
+    def __init__(self, ISBN: int, genre: str, author: str):
+        self.ISBN = ISBN
+        self.genre = genre
+        self.author = author
+    
+    def __str__(self) -> str:
+        return f"{self.ISBN}, Жанр: {self.genre} Автор: {self.author}"
+
+class Library:
+    def __init__(self, name: str, location: str):
+        self.name = name
+        self.location = location
+        self.fond: list[Publication] = []
+        
+    def add_publication(self, publication: Publication) -> None:
+        if publication not in self.fond:
+            self.fond.append(publication)
+    
+    def remove_publication(self, publication: Publication) -> None:
+        if publication in self.fond:
+            self.fond.remove(publication)
+    
+    def count_fond(self) -> None:
+        return len(self.fond)
+    
+    def __str__(self) -> str:
+        return f"Общее количество книг в библиотеке: {len(self.fond)}"
+    
+    def get_fond(self, index: int) -> Publication:
+        if 0 <= index < len(self.fond):
+            return self.fond[index]
+        else:
+            raise IndexError()
+    
+    def get_fond_publication(self) -> list[Publication]:
+        return list(self.fond)
+    
+    def __str__(self) -> str:
+        return f"{self.name}, Число публикаций: {len(self.fond)}"
+    
+    def show_collection(self):
+        print(f"Библиотека {self.name} ({self.location}):")
+        for pub in self.fond:
+            print(f"  ISBN: {pub.ISBN}, Жанр: {pub.genre}, Автор: {pub.author}")
+    
+    
+def main():
+    Library_1 = Library('Кошкин дом', "Дом Пушкина")
+    Library_2 = Library("Аркадий дом", "Таллин")
+    
+    Library_1.add_publication(Publication(1241243, "Хоррор", "Аркадий"))
+    Library_1.add_publication(Publication(2331231,"Фэнтези", "Твоя мамаша"))
+    Library_1.add_publication(Publication(51314, "Приключения", "Кузнецов"))
+    
+    Library_2.add_publication(Publication(51243, "Научная фантастика", "МС"))
+    Library_2.add_publication(Publication(21512451, "Хоррор", "Сэнсее"))
+    
+    Author_1 = Author("Томас Дилан", "Биография Томаса Дилана")
+    
+    Author_1.add_work(Work("Do not go gentle into that goodnight", 1))
+    
+    print(Library_1)
+    print(Library_1.get_fond(1))
+    print(Library_1.get_fond_publication())
+    Library_2.add_publication(Publication(2142143, "Биография", "Курису Макисэ"))
+    print(Library_2)
+    
+    Library_1.show_collection()
+    
+    
+if __name__ == "__main__":
+    main()

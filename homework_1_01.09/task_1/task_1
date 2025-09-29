@@ -1,0 +1,20 @@
+class Car:
+    def __init__(self, brand, model, mileage):
+        self.brand: str = brand
+        self.model: str = model
+        self.mileage: int = mileage
+        
+    def update_Mileage(self, new_Mileage):
+        self.mileage += new_Mileage
+
+    def __str__(self) -> str:
+        return f'Проехал {self.mileage} км'
+    
+def main():
+    b1 = Car("Tesla", "ModelS", 200)
+    print(b1)
+    b1.update_Mileage(100)
+    print(b1)
+        
+if __name__ == '__main__':
+    main()

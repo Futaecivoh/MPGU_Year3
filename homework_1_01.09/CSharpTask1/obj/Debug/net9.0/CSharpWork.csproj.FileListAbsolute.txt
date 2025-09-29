@@ -1,0 +1,14 @@
+C:\Users\futa\Documents\University\1Lesson_1.09\CSharpWork\bin\Debug\net9.0\CSharpWork.exe
+C:\Users\futa\Documents\University\1Lesson_1.09\CSharpWork\bin\Debug\net9.0\CSharpWork.deps.json
+C:\Users\futa\Documents\University\1Lesson_1.09\CSharpWork\bin\Debug\net9.0\CSharpWork.runtimeconfig.json
+C:\Users\futa\Documents\University\1Lesson_1.09\CSharpWork\bin\Debug\net9.0\CSharpWork.dll
+C:\Users\futa\Documents\University\1Lesson_1.09\CSharpWork\bin\Debug\net9.0\CSharpWork.pdb
+C:\Users\futa\Documents\University\1Lesson_1.09\CSharpWork\obj\Debug\net9.0\CSharpWork.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\futa\Documents\University\1Lesson_1.09\CSharpWork\obj\Debug\net9.0\CSharpWork.AssemblyInfoInputs.cache
+C:\Users\futa\Documents\University\1Lesson_1.09\CSharpWork\obj\Debug\net9.0\CSharpWork.AssemblyInfo.cs
+C:\Users\futa\Documents\University\1Lesson_1.09\CSharpWork\obj\Debug\net9.0\CSharpWork.csproj.CoreCompileInputs.cache
+C:\Users\futa\Documents\University\1Lesson_1.09\CSharpWork\obj\Debug\net9.0\CSharpWork.dll
+C:\Users\futa\Documents\University\1Lesson_1.09\CSharpWork\obj\Debug\net9.0\refint\CSharpWork.dll
+C:\Users\futa\Documents\University\1Lesson_1.09\CSharpWork\obj\Debug\net9.0\CSharpWork.pdb
+C:\Users\futa\Documents\University\1Lesson_1.09\CSharpWork\obj\Debug\net9.0\CSharpWork.genruntimeconfig.cache
+C:\Users\futa\Documents\University\1Lesson_1.09\CSharpWork\obj\Debug\net9.0\ref\CSharpWork.dll
